@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/*.zip
+data/train.csv
+data/test.csv
+data/sample_submission.csv
+out/*.npz
+out/submission_*.csv

@@ -1,0 +1,7 @@
+{"idea": "same weekday, last known year", "off by %": 14.5, "runs": [14.5], "by year": [8.36, 16.32, 18.85]}
+{"idea": "LSTM, calendar and holidays", "off by %": 14.51, "runs": [14.51, 14.52, 14.49], "by year": [8.3, 18.68, 16.57]}
+{"idea": "+ GDP, but only what we knew in 2013", "off by %": 13.14, "runs": [13.1, 13.17, 13.16], "by year": [5.55, 16.7, 17.2]}
+{"idea": "+ GDP of the real year", "off by %": 4.83, "runs": [4.84, 4.82, 4.82], "by year": [4.27, 4.58, 5.63]}
+{"idea": "the same, no memory", "off by %": 5.36, "runs": [5.37, 5.35, 5.35], "by year": [4.84, 5.1, 6.13]}
+{"idea": "the same, simple RNN", "off by %": 4.88, "runs": [4.89, 4.88, 4.88], "by year": [4.32, 4.66, 5.67]}
+{"idea": "the same, LSTM without holidays", "off by %": 5.29, "runs": [5.27, 5.27, 5.32], "by year": [4.79, 5.04, 6.04]}
